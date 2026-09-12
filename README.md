@@ -206,11 +206,11 @@ incron detects the file change, invokes `sysadmin_manager`, which passes the (no
 ```bash
 # User flag
 cat /home/asterisk/user.txt
-b43fa17d0cc72de79e3b9d10b865948a
+b43XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 # Root flag
 cat /root/root.txt
-c7a639bb539d6f2f5380275ca03c4067
+c7a639bbXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
 ![Flags](Flags.png)
